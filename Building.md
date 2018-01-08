@@ -137,6 +137,8 @@ If you want to use Cygwin to build libfplist make sure to have the following pac
 * libtool
 * make
 * pkg-config
+* flex
+* byacc
 
 After following the GNU Compiler Collection (GCC) build instructions you should end up with the following DLL:
 ```
@@ -194,7 +196,8 @@ To build libfplist on Sun Solaris make sure that /usr/ccs/bin and /usr/sfw/bin a
 # Using Minimalist GNU for Windows (MinGW)
 To compile libfplist using MinGW you'll need:
 * MinGW
-
+* flex
+* byacc
 
 To build use:
 ```
@@ -426,7 +429,7 @@ This will create a subdirectory named vs2010 which contains the Visual Studio
 
 To build libfplist using the Debian package tools make sure you have the following packages installed:
 ```
-sudo apt-get install build-essential debhelper fakeroot autotools-dev 
+sudo apt-get install build-essential debhelper fakeroot autotools-dev flex byacc
 ```
 
 If you downloaded the source using git make sure to run ./configure at least once to generate the dpkg packaging files.
@@ -451,7 +454,7 @@ sudo dpkg -i libfplist_<version>-1_<arch>.deb
 # Using RedHat package tools (RPM)
 To build libfplist using the RedHat package tools make sure you have the following packages installed:
 ```
-yum install rpm-build 
+yum install rpm-build flex byacc
 ```
 
 To build:
