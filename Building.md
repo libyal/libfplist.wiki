@@ -46,6 +46,8 @@ To retrieve the source from the git repository make sure to install:
 * autopoint or gettextize
 * libtoolize
 * pkg-config
+* flex
+* byacc
 
 To download and prepare the source for building run:
 ```
@@ -87,6 +89,10 @@ Before you build the libfplist source code using the GNU Compiler Collection (GC
 
 * On a Linux system make sure you have build-essential (Debian-based) or the Development Tools (RedHat-based) packages installed.
 * On a macOS system make sure you have XCode (with command line tools) or MacPorts (or equivalent) installed.
+
+Also make sure to have the following dependencies including source headers installed:
+* flex
+* byacc
 
 To build the libfplist source code change into the source directory and run the following commands:
 ```
