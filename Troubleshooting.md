@@ -54,3 +54,10 @@ The procedure entry point DecodePointer could not be located in the dynamic link
 
 You are likely trying to run an executable created by Visual Studio 2010 or later on a version of Windows that is no longer supported. 
 
+## Format or behavioral errors
+### Verbose and debug output
+libfplist comes with a build feature named "verbose and debug output".
+This enables the library to output a lot of format debug information when enabled.
+
+Also see: [Building](https://github.com/libyal/libfplist/wiki/Building)
+
