@@ -62,14 +62,14 @@ The source from the git repository will not work without synchronizing the libra
 ### Debian/Ubuntu
 On Debian based Linux distributions such as Ubuntu install the following packages:
 ```
-sudo apt install autoconf automake autopoint libtool pkg-config
+sudo apt install git autoconf automake autopoint libtool pkg-config flex byacc
 ```
 
 ### macOS
 On macOS the XCode command line tools no longer provide the autotools you can obtain them e.g. via [MacPorts](https://www.macports.org/).
 Install the following packages:
 ```
-sudo port install autoconf automake gettext libtool pkgconfig
+sudo port install git autoconf automake gettext libtool pkgconfig flex byacc
 ```
 
 ### Microsoft Visual Studio
@@ -78,10 +78,9 @@ Since Microsoft Visual Studio does not come with a Unix shell or equivalent you'
 git clone https://github.com/libyal/libfplist.git
 cd libfplist\
 .\synclibs.ps1
+.\syncwinflexbison.ps1
 .\autogen.ps1
 ```
-
-Check "appveyor.yml" to make sure there are additional PowerShell scripts you need to run.
 
 # Using GNU Compiler Collection (GCC)
 
