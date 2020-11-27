@@ -2,9 +2,17 @@ libfplist is a library for plist formats.
 
 Project information:
 
-
 * Status: experimental
 * Licence: LGPLv3+
+
+Read-only supported formats:
+
+* XML plist format
+
+Unsupported formats:
+
+* ASCII plist format
+* Binary plist format
 
 For more information see:
 
