@@ -18,5 +18,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libfplist/wiki/Building)
 * [Downloads](https://github.com/libyal/libfplist/releases)
-* [Documentation](https://github.com/libyal/libfplist/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libfplist/tree/main/documentation)
 
